@@ -6,6 +6,7 @@ This is the way to install the VB's add-on on CentOs 9
 * sudo yum install elfutils-libelf-devel
 * unmonth all disk from CentOS
 * Add additionnal add on from VirtualBox
+* run setup
 * restart session / Reboot 
 
 It's ood ! 
